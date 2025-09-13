@@ -1,0 +1,25 @@
+{
+  "name": "mealplaner",
+  "version": "1.0.0",
+  "description": "It will help plan a meal with correct amount calories",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \\\"Error: no test specified\\\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Deepakpar/MealPlaner.git"
+  },
+  "keywords": [
+    "nutrition",
+    "diet",
+    "meals",
+    "planner"
+  ],
+  "author": "Deepak",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Deepakpar/MealPlaner/issues"
+  },
+  "homepage": "https://github.com/Deepakpar/MealPlaner#readme"
+}
